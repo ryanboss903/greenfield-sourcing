@@ -5,7 +5,7 @@ import { Toaster } from '@/components/ui/toaster';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import NotFound from '@/pages/not-found';
 import { SiteShell } from '@/components/site-shell';
-import { Home, DesignPage, CleaningPage, CarpetPage, SofaPage, HousePage, ProjectsPage, AboutPage, ContactPage } from '@/pages/site-pages';
+import { Home, DesignPage, CleaningPage, CarpetPage, SofaPage, HousePage, ProjectsPage, AboutPage, ContactPage, LocationPage } from '@/pages/site-pages';
 import {
   Route,
   Switch,
@@ -28,6 +28,7 @@ function Router() {
           <Route path="/carpet-cleaning" component={CarpetPage} />
         <Route path="/sofa-cleaning" component={SofaPage} />
           <Route path="/house-cleaning" component={HousePage} />
+        <Route path="/locations/:slug" component={LocationPage} />
           <Route path="/projects" component={ProjectsPage} />
           <Route path="/about" component={AboutPage} />
           <Route path="/contact" component={ContactPage} />
