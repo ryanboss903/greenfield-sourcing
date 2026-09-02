@@ -1,0 +1,584 @@
+Build a premium, production-quality website for a Kenyan company called **Greenfield Sourcing**.
+
+Domain:
+**https://greenfieldsourcing.co.ke**
+
+The company has two primary business divisions and ONLY these two should dominate the website:
+
+1. **Interior Design**
+2. **Interior Cleaning**
+
+Cleaning services should include:
+
+* House cleaning
+* Carpet cleaning
+* Deep interior cleaning
+* Residential cleaning
+* Commercial/interior cleaning
+* Move-in/move-out cleaning where appropriate
+
+Interior design services should include:
+
+* Residential interior design
+* Commercial interior design
+* Space planning
+* Interior styling
+* Furniture and décor coordination
+* Interior design projects
+
+IMPORTANT:
+Do not turn this into a generic cleaning-company template.
+Greenfield should feel like a **premium interior design studio combined with a high-end professional interior cleaning company**.
+
+The visual quality is extremely important.
+
+## DESIGN DIRECTION
+
+Use a sophisticated, editorial, premium aesthetic inspired by modern Dribbble/Webflow/Framer interior-design and cleaning-service websites.
+
+Use the following visual principles:
+
+* Soft warm off-white backgrounds
+* Elegant muted sage/olive green accents
+* Warm beige/taupe tones
+* Very subtle pastel colors
+* Dark charcoal typography
+* Large editorial headlines
+* Generous whitespace
+* Large high-quality photography
+* Rounded cards with tasteful corner radii
+* Soft shadows
+* Subtle gradients
+* Layered/floating cards
+* Asymmetrical layouts
+* Image overlaps
+* Smooth horizontal image carousels
+* Before/after cleaning imagery
+* Interior design project gallery
+* Subtle glass/frosted UI only where tasteful
+* Premium micro-interactions
+* Smooth scroll animations
+* Gentle hover effects
+* Parallax-style depth where performance allows
+* Sophisticated 3D depth rather than gimmicky 3D
+* Excellent mobile experience
+
+The website should feel:
+clean, calm, expensive, trustworthy, modern, architectural, warm and luxurious.
+
+DO NOT:
+
+* use cheesy stock-cleaning-company graphics
+* use excessive green
+* use giant generic gradients
+* use cartoon illustrations
+* use excessive glassmorphism
+* use excessive animations
+* make the website look like a SaaS dashboard
+* make every section a rectangular card
+* use fake reviews
+* invent company statistics
+* invent awards
+* invent clients
+* invent years of experience
+* invent addresses
+* invent phone numbers
+* invent certifications
+
+If information is unavailable, use clearly marked placeholders.
+
+## TECH STACK
+
+Use the best modern stack available in this Replit environment.
+
+Prefer:
+
+* Next.js
+* TypeScript
+* Tailwind CSS
+* modern component architecture
+* optimized images
+* accessible semantic HTML
+* responsive design
+
+If the existing Replit environment already has a working framework, preserve it unless there is a strong technical reason to change it.
+
+## SITE STRUCTURE
+
+Create these main routes:
+
+/
+/interior-design
+/interior-cleaning
+/carpet-cleaning
+/house-cleaning
+/projects
+/about
+/contact
+
+Each important route must be a real crawlable URL.
+
+## HOME PAGE
+
+Create a visually exceptional homepage.
+
+HEADER:
+
+* Greenfield Sourcing logo/wordmark
+* Navigation
+* Interior Design
+* Interior Cleaning
+* Projects
+* About
+* Contact
+* prominent "Get a Quote" CTA
+* mobile navigation
+
+HERO:
+Create a premium editorial hero.
+
+Possible headline direction:
+
+"Beautiful spaces.
+Immaculately maintained."
+
+Supporting copy should clearly communicate that Greenfield Sourcing provides both interior design and professional interior cleaning.
+
+Include:
+
+* large interior photograph
+* secondary floating image/card
+* subtle animated visual element
+* primary CTA: "Get a Quote"
+* secondary CTA: "Explore Our Services"
+
+Below the hero, immediately communicate the two business divisions:
+
+INTERIOR DESIGN
+"Spaces designed around the way you live and work."
+
+INTERIOR CLEANING
+"Professional care for the spaces that matter."
+
+Make these two sections visually distinct and highly attractive.
+
+## SERVICES SECTION
+
+Create elegant service cards.
+
+Interior Design:
+
+* Residential Interior Design
+* Commercial Interior Design
+* Space Planning
+* Interior Styling
+
+Interior Cleaning:
+
+* House Cleaning
+* Carpet Cleaning
+* Deep Cleaning
+* Commercial Interior Cleaning
+
+Each card should have:
+
+* relevant image
+* short description
+* subtle hover animation
+* arrow/navigation
+* link to the relevant page
+
+## IMAGE CAROUSEL
+
+Create a smooth horizontal image carousel for interior design and cleaning work.
+
+The carousel must:
+
+* support touch/swipe on mobile
+* support mouse dragging if practical
+* have navigation controls
+* have smooth transitions
+* not cause layout shift
+* use real project images when the user later uploads them
+
+Create a simple local image directory structure so I can easily add images later.
+
+Use clear placeholders for missing images rather than broken images.
+
+## PROJECTS
+
+Create a premium visual project gallery.
+
+Support:
+
+* masonry-style or editorial grid
+* large featured project
+* category filters:
+  Interior Design
+  Cleaning
+  Before & After
+
+Each project should support:
+
+* image
+* title
+* category
+* description
+* optional location
+* optional date
+
+Do not fabricate project information.
+
+## CLEANING BEFORE/AFTER
+
+Create a visually strong before/after section.
+
+Make it possible to add real client images later.
+
+Include:
+
+* before image
+* after image
+* draggable comparison slider if practical
+* service label
+
+## INTERIOR DESIGN SECTION
+
+Make this feel like an actual interior design studio.
+
+Use:
+
+* editorial photography
+* project cards
+* design philosophy
+* process section
+* visual storytelling
+
+Possible process:
+
+1. Consultation
+2. Concept
+3. Design Development
+4. Execution
+5. Final Reveal
+
+Do not claim these are official company processes unless clearly presented as proposed/general process content.
+
+## INTERIOR CLEANING SECTION
+
+Present cleaning professionally.
+
+Include:
+
+* house cleaning
+* carpet cleaning
+* deep cleaning
+* commercial interior cleaning
+
+Emphasize:
+
+* attention to detail
+* professional presentation
+* care for interiors
+* reliable service
+
+Do not make unsupported claims such as "100% guaranteed", "chemical-free", "eco-friendly", "certified", etc. unless provided by the client.
+
+## WHY GREENFIELD
+
+Create a premium trust section.
+
+Use placeholders for any claims that require client confirmation.
+
+## CONTACT / CONVERSION
+
+Make conversion extremely easy.
+
+Include:
+
+* phone CTA
+* WhatsApp CTA
+* email
+* contact form
+* service selector
+* preferred date/time
+* message field
+
+Use placeholders:
+
+[GREENFIELD_PHONE]
+[GREENFIELD_WHATSAPP]
+[GREENFIELD_EMAIL]
+[GREENFIELD_LOCATION]
+[GREENFIELD_SERVICE_AREA]
+
+Make WhatsApp links use the correct wa.me format once the real number is supplied.
+
+Create strong CTAs throughout the site:
+"Request a Quote"
+"Talk to Greenfield"
+"Book a Cleaning"
+"Start Your Design Project"
+
+## FOOTER
+
+Include:
+Greenfield Sourcing
+Interior Design
+Interior Cleaning
+Carpet Cleaning
+House Cleaning
+Projects
+About
+Contact
+Phone
+WhatsApp
+Email
+Location/service area
+Social links as placeholders if not supplied
+
+## SEO REQUIREMENTS
+
+SEO is a first-class requirement.
+
+Implement technical SEO throughout the application.
+
+Every route must have:
+
+* unique title
+* unique meta description
+* canonical URL
+* Open Graph metadata
+* social metadata where appropriate
+
+Use descriptive titles rather than generic titles like "Home".
+
+Example direction:
+
+Homepage:
+"Greenfield Sourcing | Interior Design & Cleaning Services in Kenya"
+
+Interior Design:
+"Interior Design Services in Kenya | Greenfield Sourcing"
+
+Interior Cleaning:
+"Interior Cleaning Services in Kenya | Greenfield Sourcing"
+
+Carpet Cleaning:
+"Carpet Cleaning Services in Kenya | Greenfield Sourcing"
+
+House Cleaning:
+"House Cleaning Services | Greenfield Sourcing Kenya"
+
+Do not keyword-stuff.
+
+Create natural, useful copy around actual services.
+
+Use important phrases naturally, including variations of:
+
+* Greenfield Sourcing
+* interior design Kenya
+* interior designers Kenya
+* interior cleaning Kenya
+* cleaning services Kenya
+* house cleaning Kenya
+* carpet cleaning Kenya
+
+Only use location-specific phrases when the actual service location is confirmed.
+
+## STRUCTURED DATA
+
+Implement valid JSON-LD structured data.
+
+Include:
+
+* Organization
+* LocalBusiness
+* WebSite
+* BreadcrumbList where appropriate
+* Service information where appropriate
+
+Use placeholders for unknown business information.
+
+Do not invent:
+
+* address
+* phone
+* ratings
+* reviews
+* opening hours
+* price ranges
+* awards
+
+If review schema is used, only use real reviews supplied by the business and follow Google's structured-data rules.
+
+## SITEMAP
+
+Generate a production-ready sitemap.xml containing the canonical public routes.
+
+Include:
+/
+/interior-design
+/interior-cleaning
+/carpet-cleaning
+/house-cleaning
+/projects
+/about
+/contact
+
+Also generate robots.txt that allows legitimate search-engine crawling and references the sitemap.
+
+## CANONICAL DOMAIN
+
+The preferred canonical domain is:
+
+https://greenfieldsourcing.co.ke/
+
+Do not create duplicate canonical versions unnecessarily.
+
+## PERFORMANCE
+
+Optimize aggressively for:
+
+* mobile performance
+* Core Web Vitals
+* image loading
+* lazy loading below-the-fold images
+* modern image formats
+* avoiding huge JavaScript bundles
+* avoiding unnecessary animation libraries
+* preventing layout shift
+* accessible navigation
+* fast initial rendering
+
+Images must have meaningful alt text.
+
+Do not use filenames like:
+IMG_1234.jpg
+
+Instead use descriptive filenames/alt text when images are added, for example:
+greenfield-carpet-cleaning-before-after.jpg
+
+## ACCESSIBILITY
+
+Use:
+
+* semantic HTML
+* proper heading hierarchy
+* accessible buttons
+* keyboard navigation
+* visible focus states
+* sufficient contrast
+* descriptive alt text
+* accessible forms
+* reduced-motion support
+
+## IMPORTANT JAVASCRIPT SEO REQUIREMENT
+
+Do not build critical SEO content so that Google can only discover it after complicated client-side JavaScript execution.
+
+Important text, headings, links and service descriptions must exist in crawlable HTML/DOM.
+
+Use real anchor links for navigation.
+
+Do not hide the main service content inside canvas/WebGL.
+
+3D and animations are decorative enhancements, not the foundation of the website.
+
+## IMAGE SYSTEM
+
+Create a clear structure such as:
+
+public/images/
+public/images/interior-design/
+public/images/cleaning/
+public/images/projects/
+public/images/before-after/
+
+I will later upload real photos from the client's gallery.
+
+Make replacing placeholder images extremely easy.
+
+When real client images are supplied, use them prominently.
+
+DO NOT use random low-quality stock images just to fill space if good placeholders can be designed.
+
+If external images are temporarily used during development, make the image source easy to replace.
+
+## ANIMATION
+
+Use sophisticated but restrained animation.
+
+Examples:
+
+* hero image reveal
+* fade/slide section entrances
+* smooth card hover
+* image scale on hover
+* horizontal carousel movement
+* subtle floating layers
+* smooth page transitions if they do not hurt SEO/performance
+
+Respect prefers-reduced-motion.
+
+Do not make the site feel like an animation demo.
+
+## MOBILE
+
+Mobile is a first-class design target.
+
+On mobile:
+
+* preserve premium typography
+* simplify navigation
+* make CTAs thumb-friendly
+* make carousels swipeable
+* prevent horizontal overflow
+* optimize images
+* maintain beautiful spacing
+* make WhatsApp and phone CTAs extremely easy to access
+
+## OPTIONAL FLOATING CONTACT
+
+Create a tasteful floating contact action on mobile:
+
+* WhatsApp
+* Call
+
+Do not make it obstruct content.
+
+## DESIGN QUALITY BAR
+
+The final result should look like something a professional Kenyan interior design/cleaning company could confidently show to high-value residential and commercial clients.
+
+Do not stop after making the basic pages.
+
+Actually polish:
+
+* typography
+* spacing
+* image composition
+* responsive behavior
+* hover states
+* loading states
+* empty states
+* forms
+* footer
+* navigation
+* accessibility
+* SEO metadata
+* structured data
+* sitemap
+* robots.txt
+* 404 page
+
+Before considering the task complete, inspect the application visually at desktop, tablet and mobile widths.
+
+Fix anything that looks generic, cramped, amateur, broken, repetitive or template-like.
+
+Do not merely describe what should be built.
+
+BUILD THE WEBSITE.
+
+After implementation, run the project and verify that all routes work.
+Fix build errors and console errors before finishing.
