@@ -1,0 +1,1 @@
+- [GitHub empty repositories](github-empty-repo-bootstrap.md) — initialize an empty GitHub repo with one contents commit before using the Git tree API.
