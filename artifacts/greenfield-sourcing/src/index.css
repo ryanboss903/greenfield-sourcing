@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&display=swap');
 @import 'tailwindcss';
 @import 'tw-animate-css';
 @plugin "@tailwindcss/typography";
@@ -78,72 +79,44 @@
   --elevate-1: rgba(0, 0, 0, 0.03);
   --elevate-2: rgba(0, 0, 0, 0.08);
 
-  --background: red; /*replace with H S L */
-
-  --foreground: red; /*replace with H S L */
-
-  --border: red; /*replace with H S L */
-
-  --card: red; /*replace with H S L */
-
-  --card-foreground: red; /*replace with H S L */
-
-  --card-border: red; /*replace with H S L */
-
-  --sidebar: red; /*replace with H S L */
-
-  --sidebar-foreground: red; /*replace with H S L */
-
-  --sidebar-border: red; /*replace with H S L */
-
-  --sidebar-primary: red; /*replace with H S L */
-
-  --sidebar-primary-foreground: red; /*replace with H S L */
-
-  --sidebar-accent: red; /*replace with H S L */
-
-  --sidebar-accent-foreground: red; /*replace with H S L */
-
-  --sidebar-ring: red; /*replace with H S L */
-
-  --popover: red; /*replace with H S L */
-
-  --popover-foreground: red; /*replace with H S L */
-
-  --popover-border: red; /*replace with H S L */
-
-  --primary: red; /*replace with H S L */
-
-  --primary-foreground: red; /*replace with H S L */
-
-  --secondary: red; /*replace with H S L */
-
-  --secondary-foreground: red; /*replace with H S L */
-
-  --muted: red; /*replace with H S L */
-
-  --muted-foreground: red; /*replace with H S L */
-
-  --accent: red; /*replace with H S L */
-
-  --accent-foreground: red; /*replace with H S L */
-
-  --destructive: red; /*replace with H S L */
-
-  --destructive-foreground: red; /*replace with H S L */
-
-  --input: red; /*replace with H S L */
-  --ring: red; /*replace with H S L */
-  --chart-1: red; /*replace with H S L */
-  --chart-2: red; /*replace with H S L */
-  --chart-3: red; /*replace with H S L */
-  --chart-4: red; /*replace with H S L */
-  --chart-5: red; /*replace with H S L */
-
-  --app-font-sans: 'Inter', sans-serif;
-  --app-font-serif: Georgia, serif;
-  --app-font-mono: Menlo, monospace;
-  --radius: 0.5rem; /* 8px */
+  --background: 42 29% 95%;
+  --foreground: 157 17% 17%;
+  --border: 40 18% 83%;
+  --card: 40 32% 97%;
+  --card-foreground: 157 17% 17%;
+  --card-border: 40 18% 83%;
+  --sidebar: 157 20% 22%;
+  --sidebar-foreground: 42 29% 95%;
+  --sidebar-border: 157 16% 30%;
+  --sidebar-primary: 42 29% 95%;
+  --sidebar-primary-foreground: 157 20% 22%;
+  --sidebar-accent: 157 17% 29%;
+  --sidebar-accent-foreground: 42 29% 95%;
+  --sidebar-ring: 35 80% 53%;
+  --popover: 40 32% 97%;
+  --popover-foreground: 157 17% 17%;
+  --popover-border: 40 18% 83%;
+  --primary: 157 20% 22%;
+  --primary-foreground: 42 29% 95%;
+  --secondary: 39 22% 88%;
+  --secondary-foreground: 157 17% 17%;
+  --muted: 40 20% 90%;
+  --muted-foreground: 157 9% 43%;
+  --accent: 35 80% 53%;
+  --accent-foreground: 157 20% 14%;
+  --destructive: 4 60% 46%;
+  --destructive-foreground: 42 29% 95%;
+  --input: 40 18% 79%;
+  --ring: 35 80% 53%;
+  --chart-1: 157 20% 22%;
+  --chart-2: 35 80% 53%;
+  --chart-3: 44 35% 61%;
+  --chart-4: 157 25% 46%;
+  --chart-5: 4 60% 46%;
+  --app-font-sans: 'DM Sans', sans-serif;
+  --app-font-serif: 'Instrument Serif', Georgia, serif;
+  --app-font-mono: 'Space Mono', monospace;
+  --radius: 1.15rem;
   --shadow-2xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0); /*replace with H S L */
   --shadow-xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0); /*replace with H S L */
   --shadow-sm:
@@ -227,68 +200,40 @@
   --elevate-1: rgba(255, 255, 255, 0.04);
   --elevate-2: rgba(255, 255, 255, 0.09);
 
-  --background: red; /*replace with H S L */
-
-  --foreground: red; /*replace with H S L */
-
-  --border: red; /*replace with H S L */
-
-  --card: red; /*replace with H S L */
-
-  --card-foreground: red; /*replace with H S L */
-
-  --card-border: red; /*replace with H S L */
-
-  --sidebar: red; /*replace with H S L */
-
-  --sidebar-foreground: red; /*replace with H S L */
-
-  --sidebar-border: red; /*replace with H S L */
-
-  --sidebar-primary: red; /*replace with H S L */
-
-  --sidebar-primary-foreground: red; /*replace with H S L */
-
-  --sidebar-accent: red; /*replace with H S L */
-
-  --sidebar-accent-foreground: red; /*replace with H S L */
-
-  --sidebar-ring: red; /*replace with H S L */
-
-  --popover: red; /*replace with H S L */
-
-  --popover-foreground: red; /*replace with H S L */
-
-  --popover-border: red; /*replace with H S L */
-
-  --primary: red; /*replace with H S L */
-
-  --primary-foreground: red; /*replace with H S L */
-
-  --secondary: red; /*replace with H S L */
-
-  --secondary-foreground: red; /*replace with H S L */
-
-  --muted: red; /*replace with H S L */
-
-  --muted-foreground: red; /*replace with H S L */
-
-  --accent: red; /*replace with H S L */
-
-  --accent-foreground: red; /*replace with H S L */
-
-  --destructive: red; /*replace with H S L */
-
-  --destructive-foreground: red; /*replace with H S L */
-
-  /* Used as the border around inputs. Dark mode: Should be a border that is light enough to have high contrast when rendered on a --card background. More contrast than standard --border */
-  --input: red; /*replace with H S L */
-  --ring: red; /*replace with H S L */
-  --chart-1: red; /*replace with H S L */
-  --chart-2: red; /*replace with H S L */
-  --chart-3: red; /*replace with H S L */
-  --chart-4: red; /*replace with H S L */
-  --chart-5: red; /*replace with H S L */
+  --background: 157 20% 14%;
+  --foreground: 42 29% 95%;
+  --border: 157 16% 30%;
+  --card: 157 18% 19%;
+  --card-foreground: 42 29% 95%;
+  --card-border: 157 16% 30%;
+  --sidebar: 157 20% 10%;
+  --sidebar-foreground: 42 29% 95%;
+  --sidebar-border: 157 16% 23%;
+  --sidebar-primary: 42 29% 95%;
+  --sidebar-primary-foreground: 157 20% 10%;
+  --sidebar-accent: 157 17% 25%;
+  --sidebar-accent-foreground: 42 29% 95%;
+  --sidebar-ring: 35 80% 53%;
+  --popover: 157 18% 19%;
+  --popover-foreground: 42 29% 95%;
+  --popover-border: 157 16% 30%;
+  --primary: 42 29% 95%;
+  --primary-foreground: 157 20% 14%;
+  --secondary: 157 16% 26%;
+  --secondary-foreground: 42 29% 95%;
+  --muted: 157 14% 24%;
+  --muted-foreground: 40 15% 70%;
+  --accent: 35 80% 53%;
+  --accent-foreground: 157 20% 14%;
+  --destructive: 4 60% 55%;
+  --destructive-foreground: 42 29% 95%;
+  --input: 157 16% 34%;
+  --ring: 35 80% 53%;
+  --chart-1: 42 29% 95%;
+  --chart-2: 35 80% 53%;
+  --chart-3: 44 35% 61%;
+  --chart-4: 157 25% 46%;
+  --chart-5: 4 60% 55%;
 
   --shadow-2xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
   --shadow-xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
@@ -318,6 +263,34 @@
   body {
     @apply font-sans antialiased bg-background text-foreground;
   }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { overflow-x: hidden; }
+  ::selection { background: hsl(var(--accent)); color: hsl(var(--accent-foreground)); }
+  a, button, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+  :focus-visible { outline: 2px solid hsl(var(--accent)); outline-offset: 4px; }
+}
+
+@layer utilities {
+  .display { font-family: var(--app-font-serif); }
+  .mono { font-family: var(--app-font-mono); letter-spacing: .08em; text-transform: uppercase; }
+  .page-shell { max-width: 1440px; margin: 0 auto; padding: 0 5vw; }
+  .eyebrow { font-family: var(--app-font-mono); font-size: 10px; letter-spacing: .17em; text-transform: uppercase; color: hsl(var(--muted-foreground)); }
+  .image-slot { position: relative; overflow: hidden; isolation: isolate; background: #c8c2b2; }
+  .image-slot::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(135deg, #c8c2b2 0%, #8d9680 48%, #3b4f43 100%); }
+  .image-slot::after { content: ""; position: absolute; inset: 0; opacity: .18; background-image: repeating-linear-gradient(115deg, transparent 0 38px, rgba(255,255,255,.35) 39px 40px); mix-blend-mode: screen; }
+  .image-slot-warm::before { background: linear-gradient(135deg, #d8c9b4 4%, #a88d71 45%, #596153 100%); }
+  .image-slot-deep::before { background: linear-gradient(135deg, #857b6e, #30453e 56%, #1e2927); }
+  .image-slot-plum::before { background: linear-gradient(135deg, #d7c9bc, #967d7d 49%, #47514e); }
+  .text-balance { text-wrap: balance; }
+  .grain::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 50; opacity: .035; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E"); }
+  .reveal { animation: reveal .8s cubic-bezier(.2,.8,.2,1) both; }
+  .reveal-delay { animation-delay: .12s; }
+  .reveal-delay-2 { animation-delay: .24s; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
 }
 
 /**

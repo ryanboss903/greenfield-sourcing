@@ -4,6 +4,8 @@ import { ErrorBoundary } from '@/components/error-boundary';
 import { Toaster } from '@/components/ui/toaster';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import NotFound from '@/pages/not-found';
+import { SiteShell } from '@/components/site-shell';
+import { Home, DesignPage, CleaningPage, CarpetPage, HousePage, ProjectsPage, AboutPage, ContactPage } from '@/pages/site-pages';
 import {
   Route,
   Switch,
@@ -13,30 +15,24 @@ import {
 
 const queryClient = new QueryClient();
 
-function Home() {
-  return (
-    <div className="min-h-screen w-full flex items-center justify-center bg-gray-50">
-      <div className="text-center">
-        <h1 className="text-2xl font-bold text-gray-900">
-          Replit Agent is building...
-        </h1>
-        <p className="mt-2 text-sm text-gray-600">
-          Your app will appear here once it's ready.
-        </p>
-      </div>
-    </div>
-  );
-}
-
 function Router() {
   return (
     // Keep a shared shell (sidebar, navbar) outside the boundary so it
     // survives a page crash.
     <RoutedErrorBoundary>
-      <Switch>
-        <Route path="/" component={Home} />
-        <Route component={NotFound} />
-      </Switch>
+      <SiteShell>
+        <Switch>
+          <Route path="/" component={Home} />
+          <Route path="/interior-design" component={DesignPage} />
+          <Route path="/interior-cleaning" component={CleaningPage} />
+          <Route path="/carpet-cleaning" component={CarpetPage} />
+          <Route path="/house-cleaning" component={HousePage} />
+          <Route path="/projects" component={ProjectsPage} />
+          <Route path="/about" component={AboutPage} />
+          <Route path="/contact" component={ContactPage} />
+          <Route component={NotFound} />
+        </Switch>
+      </SiteShell>
     </RoutedErrorBoundary>
   );
 }
