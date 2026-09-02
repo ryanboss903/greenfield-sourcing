@@ -7,6 +7,19 @@ export const navItems = [
   { href: '/contact', label: 'Contact' },
 ];
 
+export const business = {
+  name: 'Greenfield Interior And Cleaning Services',
+  brand: 'Greenfield Sourcing',
+  tagline: 'Where style meets cleanliness.',
+  description:
+    'We specialize in professional interior design and cleaning services, with customer satisfaction coming first.',
+  phoneDisplay: '+254 724 724781',
+  phoneHref: 'tel:+254724724781',
+  whatsappHref: 'https://wa.me/254724724781',
+  location: 'Galana River, Kenya',
+  serviceArea: 'Galana River, Kenya',
+};
+
 export const designServices = [
   { title: 'Residential interiors', href: '/interior-design', description: 'Spaces shaped around the rituals, rhythms and people who inhabit them.', tone: 'image-slot-warm' },
   { title: 'Commercial interiors', href: '/interior-design', description: 'Considered environments for hospitality, work and the way business is done.', tone: 'image-slot-deep' },
@@ -17,6 +30,7 @@ export const designServices = [
 export const cleaningServices = [
   { title: 'House cleaning', href: '/house-cleaning', description: 'A quiet, meticulous reset for homes that are lived in beautifully.', tone: 'image-slot-warm' },
   { title: 'Carpet cleaning', href: '/carpet-cleaning', description: 'Thoughtful care for the textures underfoot, from everyday upkeep to revival.', tone: 'image-slot-deep' },
+  { title: 'Sofa cleaning', href: '/sofa-cleaning', description: 'Careful cleaning for the upholstered pieces that anchor a room.', tone: 'image-slot-plum' },
   { title: 'Deep interior cleaning', href: '/interior-cleaning', description: 'The thorough pass: surfaces, details and the places often overlooked.', tone: 'image-slot' },
   { title: 'Commercial interiors', href: '/interior-cleaning', description: 'Professional presentation for workplaces, retail and shared environments.', tone: 'image-slot-plum' },
 ];
@@ -31,12 +45,13 @@ export const projects = [
 ];
 
 export const pageMeta: Record<string, { title: string; description: string }> = {
-  '/': { title: 'Greenfield Sourcing | Interior Design & Cleaning Services in Kenya', description: 'Greenfield Sourcing brings considered interior design and meticulous professional interior cleaning together for spaces in Kenya.' },
-  '/interior-design': { title: 'Interior Design Services in Kenya | Greenfield Sourcing', description: 'Explore residential and commercial interior design, space planning, styling and furniture sourcing by Greenfield Sourcing.' },
-  '/interior-cleaning': { title: 'Interior Cleaning Services in Kenya | Greenfield Sourcing', description: 'Professional interior cleaning for homes, workplaces and shared spaces, delivered with care and attention to detail.' },
-  '/carpet-cleaning': { title: 'Carpet Cleaning Services in Kenya | Greenfield Sourcing', description: 'Considered carpet cleaning for homes and interiors: a careful service for the textures underfoot.' },
-  '/house-cleaning': { title: 'House Cleaning Services | Greenfield Sourcing Kenya', description: 'A thoughtful, detailed house cleaning service for lived-in spaces that deserve to feel cared for.' },
+  '/': { title: 'Greenfield Sourcing | Interior Design & Cleaning in Galana River, Kenya', description: 'Greenfield Interior And Cleaning Services brings professional interior design, house cleaning, sofa cleaning and interior care to Galana River, Kenya.' },
+  '/interior-design': { title: 'Interior Design Services in Galana River, Kenya | Greenfield', description: 'Greenfield Sourcing offers residential and commercial interior design, space planning, styling, furniture and décor coordination in Galana River, Kenya.' },
+  '/interior-cleaning': { title: 'Interior Cleaning Services in Galana River, Kenya | Greenfield', description: 'Professional interior cleaning for homes, workplaces and commercial interiors in Galana River, Kenya, with careful attention to every surface.' },
+  '/carpet-cleaning': { title: 'Carpet Cleaning Services in Galana River, Kenya | Greenfield', description: 'Book professional carpet cleaning for residential and commercial interiors in Galana River, Kenya from Greenfield Interior And Cleaning Services.' },
+  '/sofa-cleaning': { title: 'Sofa Cleaning Services in Galana River, Kenya | Greenfield', description: 'Careful sofa and upholstery cleaning for homes and interiors in Galana River, Kenya from Greenfield Interior And Cleaning Services.' },
+  '/house-cleaning': { title: 'House Cleaning Services in Galana River, Kenya | Greenfield', description: 'Thoughtful house cleaning, residential cleaning and move-in or move-out cleaning in Galana River, Kenya.' },
   '/projects': { title: 'Projects | Greenfield Sourcing', description: 'A visual archive of Greenfield Sourcing interior design and interior cleaning work.' },
-  '/about': { title: 'About Greenfield Sourcing | Spaces with a point of view', description: 'Meet Greenfield Sourcing, a Kenyan design and interior care studio with a practical, editorial point of view.' },
-  '/contact': { title: 'Contact Greenfield Sourcing | Request a Quote', description: 'Talk to Greenfield Sourcing about an interior design project or professional interior cleaning service.' },
+  '/about': { title: 'About Greenfield Interior And Cleaning Services | Kenya', description: 'Learn about Greenfield Sourcing, a Kenyan business bringing professional interior design and cleaning services together in Galana River.' },
+  '/contact': { title: 'Contact Greenfield Sourcing | Request Interior Design or Cleaning', description: 'Contact Greenfield Interior And Cleaning Services in Galana River, Kenya by phone or WhatsApp for interior design, house cleaning, sofa cleaning or interior care.' },
 };

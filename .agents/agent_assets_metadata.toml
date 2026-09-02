@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "-ERGPSplhhziyWLaIHyCF"
+uri = "file://exports/greenfield-sourcing-codebase.zip"
+type = "unspecified"
+title = "Greenfield Sourcing full codebase"
+description = "Downloadable source archive for the Greenfield Sourcing website, including the Vite app, shared workspace files, SEO assets, sitemap, robots.txt, and deployment configuration. Dependencies, build output, and Git history are excluded."
+logical_id = "dd196b6a-f1bc-4145-b882-692b6c8ac309"
+content_hash = "sha256:3c1bfb0729538191dc55397ddbf11dc1f8d7759d7d9d36125eab010416d14061"
+size = 293339
+mtime_ms = 1788372438158
+storage_uri = "gcs://replit-rams-assets-riker/rams/assets/repl:c52c2fb4-9231-43ff-ab06-10fc245503de/dd196b6a-f1bc-4145-b882-692b6c8ac309/18f2944d-24f1-4e21-9e68-98561d098dea"
+storage_version_token = "1788372457347544"
+content_type = "application/octet-stream"

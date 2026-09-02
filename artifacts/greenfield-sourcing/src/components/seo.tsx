@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { useLocation } from 'wouter';
-import { pageMeta } from '@/data/site';
+import { business, pageMeta } from '@/data/site';
 
 export function SEO({ title, description }: { title?: string; description?: string }) {
   const [location] = useLocation();
@@ -20,19 +20,23 @@ export function SEO({ title, description }: { title?: string; description?: stri
     setMeta('og:description', finalDescription, true);
     setMeta('og:type', 'website', true);
     setMeta('og:url', `https://greenfieldsourcing.co.ke${location}`, true);
+    setMeta('og:site_name', business.brand, true);
     setMeta('twitter:card', 'summary_large_image');
+    setMeta('twitter:site', '@greenfieldsourcing');
+    setMeta('geo.region', 'KE');
+    setMeta('geo.placename', business.location);
     let canonical = document.head.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
     if (!canonical) { canonical = document.createElement('link'); canonical.rel = 'canonical'; document.head.appendChild(canonical); }
     canonical.href = `https://greenfieldsourcing.co.ke${location === '/' ? '/' : location}`;
     const schema = {
       '@context': 'https://schema.org',
       '@graph': [
-        { '@type': 'Organization', name: 'Greenfield Sourcing', url: 'https://greenfieldsourcing.co.ke/', email: '[GREENFIELD_EMAIL]', telephone: '[GREENFIELD_PHONE]' },
-        { '@type': 'LocalBusiness', name: 'Greenfield Sourcing', url: 'https://greenfieldsourcing.co.ke/', telephone: '[GREENFIELD_PHONE]', email: '[GREENFIELD_EMAIL]', areaServed: '[GREENFIELD_SERVICE_AREA]', address: { '@type': 'PostalAddress', addressLocality: '[GREENFIELD_LOCATION]', addressCountry: 'KE' } },
-        { '@type': 'WebSite', name: 'Greenfield Sourcing', url: 'https://greenfieldsourcing.co.ke/' },
-        { '@type': 'Service', name: 'Interior design', provider: { '@type': 'Organization', name: 'Greenfield Sourcing' }, areaServed: '[GREENFIELD_SERVICE_AREA]' },
-        { '@type': 'Service', name: 'Interior cleaning', provider: { '@type': 'Organization', name: 'Greenfield Sourcing' }, areaServed: '[GREENFIELD_SERVICE_AREA]' },
-        { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Greenfield Sourcing', item: 'https://greenfieldsourcing.co.ke/' }, ...(location !== '/' ? [{ '@type': 'ListItem', position: 2, name: finalTitle.split('|')[0].trim(), item: `https://greenfieldsourcing.co.ke${location}` }] : [])] },
+        { '@type': 'Organization', name: business.name, alternateName: business.brand, url: 'https://greenfieldsourcing.co.ke/', telephone: business.phoneDisplay, contactPoint: { '@type': 'ContactPoint', telephone: business.phoneDisplay, contactType: 'customer service', areaServed: 'KE' } },
+        { '@type': 'LocalBusiness', name: business.name, alternateName: business.brand, description: business.description, url: 'https://greenfieldsourcing.co.ke/', telephone: business.phoneDisplay, areaServed: { '@type': 'Place', name: business.serviceArea }, address: { '@type': 'PostalAddress', addressLocality: business.location, addressCountry: 'KE' }, makesOffer: [{ '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Interior design' } }, { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Interior cleaning' } }, { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Carpet cleaning' } }, { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Sofa cleaning' } }, { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'House cleaning' } }] },
+        { '@type': 'WebSite', name: business.brand, url: 'https://greenfieldsourcing.co.ke/', description: business.description, inLanguage: 'en-KE' },
+        { '@type': 'Service', name: 'Interior design', provider: { '@type': 'Organization', name: business.name }, areaServed: business.serviceArea },
+        { '@type': 'Service', name: 'Interior cleaning', provider: { '@type': 'Organization', name: business.name }, areaServed: business.serviceArea },
+        { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: business.brand, item: 'https://greenfieldsourcing.co.ke/' }, ...(location !== '/' ? [{ '@type': 'ListItem', position: 2, name: finalTitle.split('|')[0].trim(), item: `https://greenfieldsourcing.co.ke${location}` }] : [])] },
       ],
     };
     let script = document.getElementById('greenfield-schema');

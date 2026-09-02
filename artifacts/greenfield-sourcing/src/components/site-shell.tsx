@@ -2,7 +2,7 @@ import { useState } from 'react';
 import type { ReactNode } from 'react';
 import { Link, useLocation } from 'wouter';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
-import { navItems } from '@/data/site';
+import { business, navItems } from '@/data/site';
 
 export function SiteShell({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState(false);
@@ -33,7 +33,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
         <div className="grid gap-12 md:grid-cols-[1.5fr_1fr_1fr]">
           <div><p className="display max-w-sm text-4xl leading-[.98] md:text-5xl">Spaces worth living in. Care worth noticing.</p><p className="mt-7 max-w-xs text-sm leading-6 text-primary-foreground/65">Interior design and professional interior cleaning, brought together with a calm point of view.</p></div>
           <div><p className="mono mb-5 text-[9px] text-primary-foreground/45">Explore</p><div className="flex flex-col items-start gap-3 text-sm text-primary-foreground/75">{navItems.slice(1).map((item) => <Link key={item.href} href={item.href} data-testid={`link-footer-${item.label.toLowerCase().replace(/\s+/g, '-')}`} className="transition-colors hover:text-accent">{item.label}</Link>)}</div></div>
-          <div><p className="mono mb-5 text-[9px] text-primary-foreground/45">Talk to us</p><div className="space-y-3 text-sm text-primary-foreground/75"><a href="tel:[GREENFIELD_PHONE]" data-testid="link-footer-phone" className="block hover:text-accent">[GREENFIELD_PHONE]</a><a href="https://wa.me/[GREENFIELD_WHATSAPP]" data-testid="link-footer-whatsapp" className="block hover:text-accent">WhatsApp / [GREENFIELD_WHATSAPP]</a><a href="mailto:[GREENFIELD_EMAIL]" data-testid="link-footer-email" className="block hover:text-accent">[GREENFIELD_EMAIL]</a><p>[GREENFIELD_LOCATION]<br />Serving [GREENFIELD_SERVICE_AREA]</p></div></div>
+          <div><p className="mono mb-5 text-[9px] text-primary-foreground/45">Talk to us</p><div className="space-y-3 text-sm text-primary-foreground/75"><a href={business.phoneHref} data-testid="link-footer-phone" className="block hover:text-accent">{business.phoneDisplay}</a><a href={business.whatsappHref} target="_blank" rel="noreferrer" data-testid="link-footer-whatsapp" className="block hover:text-accent">WhatsApp / {business.phoneDisplay}</a><p>{business.location}<br />Serving {business.serviceArea}</p></div></div>
         </div>
         <div className="mt-16 flex flex-col justify-between gap-3 border-t border-primary-foreground/15 pt-5 text-[10px] text-primary-foreground/45 md:flex-row"><span>© {new Date().getFullYear()} Greenfield Sourcing</span><span className="mono">Design / Care / Kenya</span></div>
       </div>
