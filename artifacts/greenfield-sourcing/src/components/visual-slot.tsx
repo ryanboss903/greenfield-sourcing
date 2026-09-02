@@ -1,0 +1,3 @@
+export function VisualSlot({ tone = '', label = 'Image slot', alt, className = '' }: { tone?: string; label?: string; alt: string; className?: string }) {
+  return <div role="img" aria-label={alt} data-testid={`img-slot-${label.toLowerCase().replace(/\s+/g, '-')}`} className={`image-slot ${tone} ${className}`}><span className="absolute bottom-4 left-4 z-10 rounded-full border border-white/40 bg-black/10 px-3 py-1 font-mono text-[9px] uppercase tracking-[.16em] text-white backdrop-blur-sm">{label}</span></div>;
+}
