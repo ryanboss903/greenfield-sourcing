@@ -1,1 +1,2 @@
 - [GitHub empty repositories](github-empty-repo-bootstrap.md) — initialize an empty GitHub repo with one contents commit before using the Git tree API.
+- [GitHub connector tree writes](github-connector-tree-writes.md) — blob uploads can work while the Git tree endpoint is rejected by the connector proxy.

@@ -1,0 +1,127 @@
+Now perform a COMPLETE production-readiness audit of the Greenfield Sourcing website you just built.
+
+Do not redesign the website yet.
+
+First inspect the actual implementation and verify what is really present.
+
+Audit these categories individually:
+
+1. VISUAL DESIGN
+2. RESPONSIVENESS
+3. NAVIGATION
+4. ROUTING
+5. FORMS
+6. IMAGE HANDLING
+7. ACCESSIBILITY
+8. PERFORMANCE
+9. TECHNICAL SEO
+10. LOCAL SEO
+11. STRUCTURED DATA
+12. SITEMAP
+13. ROBOTS.TXT
+14. CANONICAL URLS
+15. METADATA
+16. OPEN GRAPH
+17. MOBILE UX
+18. CONVERSION/CTA
+19. BROKEN LINKS
+20. CONSOLE/BUILD ERRORS
+
+For SEO, verify every public route has:
+
+* unique title
+* unique meta description
+* canonical URL
+* correct H1
+* logical H2/H3 structure
+* crawlable internal links
+* useful visible text
+* descriptive image alt text
+* no accidental noindex
+* no accidental robots.txt blocking
+* correct canonical domain
+
+Verify the canonical domain is:
+
+https://greenfieldsourcing.co.ke/
+
+Verify these routes exist and work:
+
+/
+/interior-design
+/interior-cleaning
+/carpet-cleaning
+/house-cleaning
+/projects
+/about
+/contact
+
+Verify sitemap.xml exists and contains the correct canonical URLs.
+
+Verify robots.txt exists and references the sitemap.
+
+Verify structured data is valid JSON-LD and does NOT contain fabricated:
+
+* reviews
+* ratings
+* addresses
+* phone numbers
+* opening hours
+* awards
+* certifications
+* business claims
+
+Use placeholders wherever the client information has not yet been supplied.
+
+Verify the website does not rely on JavaScript-only rendering for critical SEO content.
+
+Verify the main navigation uses real crawlable links.
+
+Verify images are optimized and do not create unnecessary layout shift.
+
+Verify mobile navigation works.
+
+Verify contact buttons work once real contact details are inserted.
+
+Verify WhatsApp links are correctly structured once the real phone number is supplied.
+
+Verify there is no horizontal overflow on mobile.
+
+Verify animations respect prefers-reduced-motion.
+
+Check for:
+
+* broken images
+* broken links
+* 404 errors
+* console errors
+* hydration errors
+* TypeScript errors
+* build errors
+* accessibility issues
+* duplicate titles
+* duplicate meta descriptions
+* missing alt text
+* missing canonical tags
+
+Then give me a clear audit report with exactly three sections:
+
+A. PASS
+Things that are genuinely complete.
+
+B. PROBLEMS
+Things that are missing, incorrect or weak.
+
+C. FIX NOW
+Specific changes you recommend making immediately.
+
+IMPORTANT:
+Do not claim something is implemented merely because you intended to implement it.
+
+Inspect the actual code and actual running application.
+
+If something is missing, say it is missing.
+
+After the audit, fix ONLY the critical technical problems you found.
+
+Do not perform a visual redesign during this audit.
