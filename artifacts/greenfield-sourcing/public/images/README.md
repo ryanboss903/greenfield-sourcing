@@ -1,6 +1,6 @@
 # Greenfield Sourcing image slots
 
-Replace the visual placeholders in `src/components/visual-slot.tsx` and the page data with local client imagery as it becomes available.
+Real Greenfield work is stored in `real/` and clearly labeled in the website. AI-generated editorial references are stored in `ai/` and are never presented as completed Greenfield client projects.
 
 Suggested folders:
 

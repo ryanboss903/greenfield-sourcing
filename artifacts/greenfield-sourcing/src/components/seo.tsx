@@ -21,7 +21,11 @@ export function SEO({ title, description }: { title?: string; description?: stri
     setMeta('og:type', 'website', true);
     setMeta('og:url', `https://greenfieldsourcing.co.ke${location}`, true);
     setMeta('og:site_name', business.brand, true);
+    setMeta('og:image', 'https://greenfieldsourcing.co.ke/images/real/tv-wall.jpg', true);
     setMeta('twitter:card', 'summary_large_image');
+    setMeta('twitter:title', finalTitle);
+    setMeta('twitter:description', finalDescription);
+    setMeta('twitter:image', 'https://greenfieldsourcing.co.ke/images/real/tv-wall.jpg');
     setMeta('twitter:site', '@greenfieldsourcing');
     setMeta('geo.region', 'KE');
     setMeta('geo.placename', business.location);
@@ -32,7 +36,7 @@ export function SEO({ title, description }: { title?: string; description?: stri
       '@context': 'https://schema.org',
       '@graph': [
         { '@type': 'Organization', name: business.name, alternateName: business.brand, url: 'https://greenfieldsourcing.co.ke/', telephone: business.phoneDisplay, contactPoint: { '@type': 'ContactPoint', telephone: business.phoneDisplay, contactType: 'customer service', areaServed: 'KE' } },
-        { '@type': 'LocalBusiness', name: business.name, alternateName: business.brand, description: business.description, url: 'https://greenfieldsourcing.co.ke/', telephone: business.phoneDisplay, areaServed: business.serviceAreas.map((area) => ({ '@type': 'Place', name: area })), address: { '@type': 'PostalAddress', addressLocality: business.location, addressCountry: 'KE' }, makesOffer: [{ '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Interior design' } }, { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Interior cleaning' } }, { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Carpet cleaning' } }, { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Sofa cleaning' } }, { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'House cleaning' } }] },
+        { '@type': 'LocalBusiness', name: business.name, alternateName: business.brand, description: business.description, url: 'https://greenfieldsourcing.co.ke/', telephone: business.phoneDisplay, areaServed: business.serviceAreas.map((area) => ({ '@type': area === 'Kenya' ? 'Country' : 'Place', name: area })), address: { '@type': 'PostalAddress', addressLocality: 'Sabaki', addressCountry: 'KE' }, makesOffer: [{ '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Interior design' } }, { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Interior cleaning' } }, { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Carpet cleaning' } }, { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Sofa cleaning' } }, { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'House cleaning' } }] },
         { '@type': 'WebSite', name: business.brand, url: 'https://greenfieldsourcing.co.ke/', description: business.description, inLanguage: 'en-KE' },
         { '@type': 'Service', name: 'Interior design', provider: { '@type': 'Organization', name: business.name }, areaServed: business.serviceAreas },
         { '@type': 'Service', name: 'Interior cleaning', provider: { '@type': 'Organization', name: business.name }, areaServed: business.serviceAreas },

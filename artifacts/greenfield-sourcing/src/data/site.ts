@@ -16,8 +16,8 @@ export const business = {
   phoneDisplay: '+254 724 724781',
   phoneHref: 'tel:+254724724781',
   whatsappHref: 'https://wa.me/254724724781',
-  location: 'Galana River, Kenya',
-  serviceAreas: ['Galana River, Kenya', 'Nairobi County, Kenya', 'Machakos County, Kenya', 'Kajiado County, Kenya'],
+  location: 'Sabaki, Kenya',
+  serviceAreas: ['Kenya'],
 };
 
 const publicImage = (path: string) => `${import.meta.env.BASE_URL}images/${path}`;
@@ -68,15 +68,15 @@ export const projects = [
 ];
 
 export const pageMeta: Record<string, { title: string; description: string }> = {
-  '/': { title: 'Greenfield Sourcing | Interior Design & Cleaning in Kenya', description: 'Greenfield Interior And Cleaning Services brings professional interior design, house cleaning, sofa cleaning and interior care to Galana River, Nairobi, Machakos and Kajiado.' },
-  '/interior-design': { title: 'Interior Design Services in Kenya | Greenfield Sourcing', description: 'Greenfield Sourcing offers residential and commercial interior design, space planning, styling, furniture and décor coordination across Galana River, Nairobi, Machakos and Kajiado.' },
-  '/interior-cleaning': { title: 'Interior Cleaning Services in Kenya | Greenfield Sourcing', description: 'Professional interior cleaning for homes, workplaces and commercial interiors across Galana River, Nairobi, Machakos and Kajiado.' },
-  '/carpet-cleaning': { title: 'Carpet Cleaning Services in Kenya | Greenfield Sourcing', description: 'Book professional carpet cleaning for residential and commercial interiors across Galana River, Nairobi, Machakos and Kajiado.' },
-  '/sofa-cleaning': { title: 'Sofa Cleaning Services in Kenya | Greenfield Sourcing', description: 'Careful sofa and upholstery cleaning for homes and interiors across Galana River, Nairobi, Machakos and Kajiado.' },
-  '/house-cleaning': { title: 'House Cleaning Services in Kenya | Greenfield Sourcing', description: 'Thoughtful house cleaning, residential cleaning and move-in or move-out cleaning across Galana River, Nairobi, Machakos and Kajiado.' },
+  '/': { title: 'Greenfield Sourcing | Interior Design & Cleaning Kenya', description: 'Greenfield Interior And Cleaning Services is based in Sabaki and provides interior design, sofa cleaning, carpet cleaning and house cleaning nationwide across Kenya.' },
+  '/interior-design': { title: 'Interior Design Services Across Kenya | Greenfield', description: 'Residential and commercial interior design from Greenfield Sourcing, based in Sabaki and available nationwide across Kenya.' },
+  '/interior-cleaning': { title: 'Interior Cleaning Services Across Kenya | Greenfield', description: 'Professional interior cleaning for homes, offices and commercial spaces from Greenfield Sourcing, serving clients nationwide across Kenya.' },
+  '/carpet-cleaning': { title: 'Carpet Cleaning Services Across Kenya | Greenfield', description: 'Book professional carpet cleaning from Greenfield Sourcing, based in Sabaki and serving residential and commercial clients across Kenya.' },
+  '/sofa-cleaning': { title: 'Sofa Cleaning Services Across Kenya | Greenfield', description: 'Careful sofa and upholstery cleaning from Greenfield Sourcing, based in Sabaki and available for clients nationwide across Kenya.' },
+  '/house-cleaning': { title: 'House Cleaning Services Across Kenya | Greenfield', description: 'Thoughtful house cleaning from Greenfield Sourcing, based in Sabaki and available for residential clients nationwide across Kenya.' },
   '/projects': { title: 'Projects | Greenfield Sourcing', description: 'A visual archive of Greenfield Sourcing interior design and interior cleaning work.' },
-  '/about': { title: 'About Greenfield Interior And Cleaning Services | Kenya', description: 'Learn about Greenfield Sourcing, a Kenyan business bringing professional interior design and cleaning services together across Galana River, Nairobi, Machakos and Kajiado.' },
-  '/contact': { title: 'Contact Greenfield Sourcing | Request Interior Design or Cleaning', description: 'Contact Greenfield Interior And Cleaning Services by phone or WhatsApp for interior design, house cleaning, sofa cleaning or interior care in Kenya.' },
+  '/about': { title: 'About Greenfield Interior And Cleaning | Kenya', description: 'Learn about Greenfield Sourcing, an interior design and cleaning business based in Sabaki and serving clients nationwide across Kenya.' },
+  '/contact': { title: 'Contact Greenfield Sourcing | Design & Cleaning Kenya', description: 'Contact Greenfield Interior And Cleaning Services by phone or WhatsApp for interior design, sofa cleaning, house cleaning or interior care across Kenya.' },
 };
 
 for (const location of locations) {
