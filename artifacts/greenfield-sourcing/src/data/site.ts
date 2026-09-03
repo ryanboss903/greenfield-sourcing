@@ -37,12 +37,6 @@ export const images = {
   editorialOffice: publicImage('ai/editorial-office.jpg'),
 };
 
-export const locations = [
-  { slug: 'nairobi', name: 'Nairobi', county: 'Nairobi County', description: 'Interior design and professional cleaning services for homes, offices and commercial interiors across Nairobi.' },
-  { slug: 'machakos', name: 'Machakos', county: 'Machakos County', description: 'Thoughtful interior design, house cleaning and interior care for clients in Machakos and surrounding areas.' },
-  { slug: 'kajiado', name: 'Kajiado', county: 'Kajiado County', description: 'Professional interior design and cleaning services for residential and commercial spaces in Kajiado.' },
-];
-
 export const designServices = [
   { title: 'Residential interiors', href: '/interior-design', description: 'Spaces shaped around the rituals, rhythms and people who inhabit them.', tone: 'image-slot-warm', image: images.editorialLiving, imageLabel: 'Editorial reference' },
   { title: 'Commercial interiors', href: '/interior-design', description: 'Considered environments for hospitality, work and the way business is done.', tone: 'image-slot-deep', image: images.tvWall, imageLabel: 'Greenfield work' },
@@ -78,10 +72,3 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
   '/about': { title: 'About Greenfield Interior And Cleaning | Kenya', description: 'Learn about Greenfield Sourcing, an interior design and cleaning business based in Sabaki and serving clients nationwide across Kenya.' },
   '/contact': { title: 'Contact Greenfield Sourcing | Design & Cleaning Kenya', description: 'Contact Greenfield Interior And Cleaning Services by phone or WhatsApp for interior design, sofa cleaning, house cleaning or interior care across Kenya.' },
 };
-
-for (const location of locations) {
-  pageMeta[`/locations/${location.slug}`] = {
-    title: `${location.name} Interior Design & Cleaning Services | Greenfield`,
-    description: `${location.description} Contact Greenfield Sourcing for a quote on your space.`,
-  };
-}

@@ -14,7 +14,7 @@ This guide matches the current verified business information:
 1. Create or claim one profile for Greenfield Interior And Cleaning Services.
 2. Use the real business name exactly. Do not add keywords such as “best” or “cheap”.
 3. Use the Sabaki office address only if it is a real, staffed business location that is eligible to be shown under Google’s rules. If customers do not visit there, hide the street address and set the profile as a service-area business.
-4. Add Kenya as the broad service area, then add the most important cities and counties the team actually serves. Do not add places where the business cannot realistically accept work.
+4. Add Kenya as the service area and keep the coverage broad. Do not add specific places unless the business can realistically accept work there and the area is useful to customers.
 5. Choose the most accurate primary category available, then add secondary categories only when they describe genuine services.
 6. Add the verified phone number, website, business description, hours, services, and real Greenfield project photos.
 7. Keep one profile unless Greenfield later has separate eligible staffed locations. Multiple profiles for one service-area business can create suspension risk.
@@ -29,7 +29,7 @@ Keep these details consistent everywhere:
 - Phone: +254 724 724781
 - Website: https://greenfieldsourcing.co.ke/
 
-Use the same details on the website, Google Business Profile, social pages, directories, proposals, and invoices. Do not create a different address for Nairobi, Machakos, or Kajiado unless there is a real eligible location there.
+Use the same details on the website, Google Business Profile, social pages, directories, proposals, and invoices. Do not create additional office addresses for places where there is no real eligible location.
 
 ## 3. Search Console and sitemap
 
@@ -39,7 +39,7 @@ Use the same details on the website, Google Business Profile, social pages, dire
 4. Inspect the homepage and each important service page after the domain is live.
 5. Fix only real issues reported by Google. Do not repeatedly request indexing for unchanged pages.
 
-The current site includes service pages for interior design, interior cleaning, house cleaning, carpet cleaning, sofa cleaning, projects, about, contact, and service-area pages for Nairobi, Machakos, and Kajiado.
+The current site includes service pages for interior design, interior cleaning, house cleaning, carpet cleaning, sofa cleaning, projects, about, and contact.
 
 ## 4. Build useful service content
 
@@ -50,7 +50,7 @@ Prioritize helpful pages instead of many thin location pages:
 - Sofa cleaning in Kenya
 - Carpet cleaning in Kenya
 - House cleaning in Kenya
-- A page for each major service area only when it contains genuinely useful, area-relevant information
+- Area-specific pages only when they contain genuinely useful, area-relevant information and reflect real service coverage
 
 Each page should explain what Greenfield does, who it helps, what the customer should prepare, how to request a quote, and how to contact the business. Add real photos with accurate captions and alt text. Never label AI references as completed client work.
 
@@ -78,16 +78,16 @@ Avoid bulk “1000 backlinks” offers, private blog networks, copied directory 
 
 ## 7. Understand Google proximity
 
-Google local results are strongly affected by **relevance, distance, and prominence**. A Sabaki office can be a strong location signal for nearby searches, but no website edit can guarantee a top position in Nairobi or another distant city.
+Google local results are strongly affected by **relevance, distance, and prominence**. A Sabaki office can be a strong location signal for nearby searches, but no website edit can guarantee a top position in any particular city.
 
 For nationwide work, the practical strategy is:
 
 - keep the single accurate Sabaki profile
 - clearly state nationwide coverage
 - build useful service pages
-- create legitimate area pages for places actually served
+- add area-specific content only when it is genuinely useful and accurate
 - earn reviews and mentions from real customers and partners across Kenya
-- avoid pretending to have offices in cities where there is no eligible location
+- avoid pretending to have offices or local teams where there is no eligible location
 
 ## 8. Monthly routine
 
