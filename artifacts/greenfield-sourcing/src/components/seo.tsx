@@ -76,7 +76,7 @@ export function SEO({ title, description }: { title?: string; description?: stri
         alternateName: business.brand,
         legalName: business.name,
         url: 'https://greenfieldsourcing.co.ke/',
-        logo: 'https://greenfieldsourcing.co.ke/favicon.svg',
+        logo: 'https://greenfieldsourcing.co.ke/images/logo.png',
         image: 'https://greenfieldsourcing.co.ke/images/real/tv-wall.jpg',
         description: business.description,
         telephone: business.phoneDisplay,

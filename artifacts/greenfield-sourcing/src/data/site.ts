@@ -51,6 +51,9 @@ const publicImage = (path: string) => {
 };
 
 export const images = {
+  logo: publicImage('logo.png'),
+  logoWhite: publicImage('logo-white.png'),
+  logoIcon: publicImage('logo-icon.png'),
   hero: publicImage('real/tv-wall-portrait.jpg'),
   tvWall: publicImage('real/tv-wall.jpg'),
   sofaCleaning: publicImage('real/sofa-cleaning.jpg'),
