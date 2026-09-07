@@ -234,7 +234,9 @@ const prerenderRoutes = () => {
     // Inject semantic content into <div id="root"> for web crawlers before JS executes
     const semanticContent = `
     <header style="padding: 1.5rem 5vw; border-bottom: 1px solid #e5e5e5; display: flex; justify-content: space-between; align-items: center;">
-      <a href="/" style="font-size: 1.3rem; font-weight: bold; text-decoration: none; color: #1a1a1a;">Greenfield Sourcing</a>
+      <a href="/" style="display: flex; align-items: center; text-decoration: none;">
+        <img src="/images/logo.png" alt="Greenfield Sourcing" style="height: 38px; width: auto;" />
+      </a>
       <nav style="display: flex; gap: 1.25rem;">
         <a href="/" style="text-decoration: none; color: #4a4a4a; font-size: 0.85rem;">Home</a>
         <a href="/interior-design" style="text-decoration: none; color: #4a4a4a; font-size: 0.85rem;">Interior Design</a>
@@ -253,6 +255,7 @@ const prerenderRoutes = () => {
       </div>
     </main>
     <footer style="background: #1a1a1a; color: white; padding: 3rem 5vw; margin-top: 4rem;">
+      <img src="/images/logo-white.png" alt="Greenfield Sourcing" style="height: 32px; width: auto; margin-bottom: 1.5rem; display: block;" />
       <p style="font-size: 0.85rem; color: #a0a0a0;">Greenfield Sourcing • Sabaki, Kenya • Nationwide coverage including Nairobi, Mombasa, Kisumu, Nakuru &amp; Eldoret.</p>
     </footer>
     `;
